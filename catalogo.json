@@ -1,6 +1,6 @@
 {
   "schema": "tren-delantero.catalog.v1",
-  "updatedAt": "2026-12-29T15:03:12.915Z",
+  "updatedAt": "2026-12-29T16:18:03.366Z",
   "store": {
     "name": "V&D Repuestos",
     "tagline": "Repuestos, Neumáticos y Baterías.",
@@ -13,16 +13,15 @@
     "offersNote": "Precios rebajados por stock o cambio de línea. Unidades sujetas a disponibilidad.",
     "paymentLinkUrl": "https://www.tuu.cl/vydrepuestospago",
     "paymentLinkLabel": "Pagar con link",
-    "progressEndpoint": "https://tren-catalogo.inversionesvegaydelarzeltda.workers.dev/guardar-progreso",
     "catalogPath": "catalogo.json"
   },
   "theme": {
-    "preset": "mostrador",
-    "accent": "#6164FF",
+    "preset": "custom",
+    "accent": "#1006ce",
     "bg": "#f7f7f4",
-    "surface": "#FFFFF1",
+    "surface": "#ffffff",
     "ink": "#1f2421",
-    "border": "#FFFC61",
+    "border": "#c0c0c0",
     "radius": 8
   },
   "mobile": {
@@ -33,9 +32,9 @@
     "density": "comfortable"
   },
   "location": {
-    "address": "Av. Ejemplo 1234",
-    "city": "Santiago",
-    "mapsUrl": "",
+    "address": "21 de Mayo #1131",
+    "city": "Victoria",
+    "mapsUrl": "https://maps.app.goo.gl/JLV1LxT1iq1oRTFf7",
     "hours": [
       {
         "d": "Lunes a Viernes",
@@ -43,7 +42,7 @@
       },
       {
         "d": "Sábado",
-        "h": "9:00 - 14:00"
+        "h": "9:00 - 18:00"
       },
       {
         "d": "Domingo",
@@ -99,7 +98,7 @@
       "id": "cat-bandejas",
       "name": "Bandejas",
       "blurb": "Bandejas y parrillas de suspensión",
-      "img": ""
+      "img": "https://lh3.googleusercontent.com/pw/AP1GczPldm01hS_eIYAYgAOo5FRdJSkQKpnuvTRc0PowCyZr9oaD6xmAcVC9yhHC9GLWjvkfb2T1MNh10Q0vBFs-ULxRRQwUw2jmrFtXkLQgm7MGJMCLYCyvd8JC7_3qbr5vKM1ZobTZrPO8qrkcf4ngZo0d=w1334-h1000-s-no?authuser=0"
     },
     {
       "id": "cat-terminales",
@@ -134,11 +133,131 @@
   ],
   "products": [
     {
+      "id": "p-my8w2mgb-nadn7",
+      "name": "Bandeja Inferior",
+      "brand": "AND",
+      "oem": "45202-63G01",
+      "catId": "cat-bandejas",
+      "compat": [
+        {
+          "make": "SUZUKI",
+          "models": "BALENO",
+          "years": "1996-2003",
+          "cyl": "1300",
+          "version": "",
+          "motor": "G13BB",
+          "valves": "16V",
+          "fuel": "BENCINA",
+          "chassis": ""
+        },
+        {
+          "make": "SUZUKI",
+          "models": "BALENO",
+          "years": "1995-2004",
+          "cyl": "1600",
+          "version": "",
+          "motor": "G16B",
+          "valves": "16V",
+          "fuel": "BENCINA",
+          "chassis": ""
+        }
+      ],
+      "price": 31000,
+      "stock": 1,
+      "img": "https://lh3.googleusercontent.com/pw/AP1GczNus_1oBCz5QHMG47epLdQ-IOvJyumStIRzNREr3Vl5BMZ7TmKmPS48GvQrOIh2xjdI6Mq2wCmAqiHQd7Zrhg0UM48QsOZrW6V_gx22KcUij0cMiQsY8Vf9EPMUXi_UX7A_PwuPhemqxmuFpXECXAt5=w1334-h1000-s-no?authuser=0",
+      "note": "CON ROTULA",
+      "offer": false,
+      "offerPriceBefore": 0,
+      "offerNote": ""
+    },
+    {
+      "id": "p-my8uhq5d-2kj4r",
+      "name": "Bandeja Inferior",
+      "brand": "AND",
+      "oem": "54501-1W000",
+      "catId": "cat-bandejas",
+      "compat": [
+        {
+          "make": "KIA",
+          "models": "RIO 3",
+          "years": "2014-2016",
+          "cyl": "1200",
+          "version": "",
+          "motor": "G4LA",
+          "valves": "16V",
+          "fuel": "BENCINA",
+          "chassis": ""
+        },
+        {
+          "make": "KIA",
+          "models": "RIO 3",
+          "years": "2012-2017",
+          "cyl": "1400",
+          "version": "",
+          "motor": "G4FA",
+          "valves": "16V",
+          "fuel": "BENCINA",
+          "chassis": ""
+        },
+        {
+          "make": "KIA",
+          "models": "RIO 4",
+          "years": "2012-2018",
+          "cyl": "1200",
+          "version": "",
+          "motor": "G4LA",
+          "valves": "16V",
+          "fuel": "BENCINA",
+          "chassis": ""
+        },
+        {
+          "make": "KIA",
+          "models": "RIO 4",
+          "years": "2012-2018",
+          "cyl": "1400",
+          "version": "",
+          "motor": "G4FA",
+          "valves": "16V",
+          "fuel": "BENCINA",
+          "chassis": ""
+        },
+        {
+          "make": "KIA",
+          "models": "RIO 5",
+          "years": "2012-2018",
+          "cyl": "1200",
+          "version": "",
+          "motor": "G4LA",
+          "valves": "16V",
+          "fuel": "BENCINA",
+          "chassis": ""
+        },
+        {
+          "make": "KIA",
+          "models": "RIO 5",
+          "years": "2012-2018",
+          "cyl": "1400",
+          "version": "",
+          "motor": "G4FA",
+          "valves": "16V",
+          "fuel": "BENCINA",
+          "chassis": ""
+        }
+      ],
+      "price": 29500,
+      "stock": 2,
+      "img": "https://lh3.googleusercontent.com/pw/AP1GczPldm01hS_eIYAYgAOo5FRdJSkQKpnuvTRc0PowCyZr9oaD6xmAcVC9yhHC9GLWjvkfb2T1MNh10Q0vBFs-ULxRRQwUw2jmrFtXkLQgm7MGJMCLYCyvd8JC7_3qbr5vKM1ZobTZrPO8qrkcf4ngZo0d=w1334-h1000-s-no?authuser=0",
+      "note": "",
+      "offer": false,
+      "offerPriceBefore": 0,
+      "offerNote": ""
+    },
+    {
       "id": "p-mxyviuqe-fy0h",
       "name": "Palmera Aromatizante New Car",
       "brand": "California Scents",
       "oem": "ARM",
-      "catId": "",
+      "catId": "cat-mxyvbwml-pgj0",
       "compat": [],
       "price": 1000,
       "stock": 2,
