@@ -1,6 +1,6 @@
 {
   "schema": "tren-delantero.catalog.v1",
-  "updatedAt": "2026-12-23T15:47:14.808Z",
+  "updatedAt": "2026-12-29T15:03:12.915Z",
   "store": {
     "name": "V&D Repuestos",
     "tagline": "Repuestos, Neumáticos y Baterías.",
@@ -134,54 +134,6 @@
   ],
   "products": [
     {
-      "id": "p-mxyphkpc-slu4",
-      "name": "aaaaaa",
-      "brand": "aaaaaa",
-      "oem": "111111111",
-      "catId": "cat-bandejas",
-      "compat": [
-        {
-          "make": "aaaaaa",
-          "models": "bbbbbbbbb",
-          "years": "2000-3000",
-          "cyl": "1234",
-          "version": "cc",
-          "motor": "d5f6",
-          "valves": "",
-          "fuel": "bencina",
-          "chassis": "rb"
-        }
-      ],
-      "price": 3000,
-      "stock": 5,
-      "img": "https://lh3.googleusercontent.com/pw/AP1GczP-Wggkm0wkKfSAWyjcvWsYbCglBRXNicn8akWi4dyiab0gGoLa6zLBC2T-KLjz8D8yf1RP1fzqjMd020Q6lYqvEVv5zMOOXt6LNm2aWkJeizKhjiVPdVexUEdecAOgJA5Z63ZLUgl4N9nne-wUDyHV=w1334-h1000-s-no?authuser=0",
-      "note": ""
-    },
-    {
-      "id": "p-mxyulggq-egkk",
-      "name": "aaaaaaaaaaaaaaa",
-      "brand": "bbbbbbbbbbbb",
-      "oem": "ccccccccccccc",
-      "catId": "",
-      "compat": [
-        {
-          "make": "ddddddddddddd",
-          "models": "ffffffffff",
-          "years": "10-9999",
-          "cyl": "gggggggggg",
-          "version": "hhhhhhhhhhhhhhhh",
-          "motor": "yyyyyyy",
-          "valves": "jjjjjjjjjjjjj",
-          "fuel": "kkkkkkkkkkk",
-          "chassis": "llllllllll"
-        }
-      ],
-      "price": 0,
-      "stock": 123,
-      "img": "",
-      "note": ""
-    },
-    {
       "id": "p-mxyviuqe-fy0h",
       "name": "Palmera Aromatizante New Car",
       "brand": "California Scents",
@@ -190,7 +142,7 @@
       "compat": [],
       "price": 1000,
       "stock": 2,
-      "img": "",
+      "img": "https://lh3.googleusercontent.com/pw/AP1GczPUuTjrceyW6ter7uZG4owH5TRL0ZHBBRipLXBOWFFglVAxzK30HeeFAM7gk2xa43V2UOaV7AyRAtIYZE-AwnWVzl-ZnwTRd8gEhDNB9sjXMZHrtSaH_M49zQSkVVN1DGCh2D7iw-mr82AhUs_cNtIQ=w1334-h1000-s-no?authuser=0",
       "note": "",
       "offer": false,
       "offerPriceBefore": 0,
