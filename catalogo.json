@@ -1,6 +1,6 @@
 {
   "schema": "tren-delantero.catalog.v1",
-  "updatedAt": "2026-12-30T16:21:13.429Z",
+  "updatedAt": "2026-12-30T16:21:48.596Z",
   "store": {
     "name": "V&D Repuestos",
     "tagline": "Repuestos, Neumáticos y Baterías.",
@@ -132,33 +132,6 @@
     }
   ],
   "products": [
-    {
-      "id": "p-myacdl6f-750y3",
-      "name": "Nuevo repuesto",
-      "brand": "",
-      "oem": "",
-      "catId": "cat-bandejas",
-      "compat": [
-        {
-          "make": "",
-          "models": "",
-          "years": "",
-          "cyl": "",
-          "version": "",
-          "motor": "",
-          "valves": "",
-          "fuel": "",
-          "chassis": ""
-        }
-      ],
-      "price": 0,
-      "stock": 0,
-      "img": "",
-      "note": "",
-      "offer": false,
-      "offerPriceBefore": 0,
-      "offerNote": ""
-    },
     {
       "id": "p-myac9hrb-yvewa",
       "name": "Bandeja Inferior",
