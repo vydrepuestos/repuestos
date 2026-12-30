@@ -1,6 +1,6 @@
 {
   "schema": "tren-delantero.catalog.v1",
-  "updatedAt": "2026-12-30T16:21:48.596Z",
+  "updatedAt": "2026-12-30T16:23:20.348Z",
   "store": {
     "name": "V&D Repuestos",
     "tagline": "Repuestos, Neumáticos y Baterías.",
@@ -102,9 +102,9 @@
     },
     {
       "id": "cat-terminales",
-      "name": "Frenos",
-      "blurb": "Discos, Pastillas  y Liquido",
-      "img": "https://lh3.googleusercontent.com/pw/AP1GczPiQvQzZ2OlXsu0BaCbZLbdopCY_TyW404okUkymBxXvr08T48hrD57fNf4V2owrI7j4qOAacGG58aOiDh9lK-2OY1f9Qs4xQm_gYkcFJ6PRJ_PLbP2TUIhRnONrK__ufeKjAdZcZRUgKWOzhchoFw=w1333-h1000-s-no?authuser=0"
+      "name": "Terminales",
+      "blurb": "Terminales de dirección",
+      "img": ""
     },
     {
       "id": "cat-rotulas",
@@ -133,218 +133,10 @@
   ],
   "products": [
     {
-      "id": "p-myac9hrb-yvewa",
-      "name": "Bandeja Inferior",
-      "brand": "DAICHI",
-      "oem": "54501-1E000 / BND004081",
-      "catId": "cat-bandejas",
-      "compat": [
-        {
-          "make": "HYUNDAI",
-          "models": "ACCENT",
-          "years": "2004-2006",
-          "cyl": "1300",
-          "version": "",
-          "motor": "PRIME",
-          "valves": "12V",
-          "fuel": "BENCINA",
-          "chassis": ""
-        },
-        {
-          "make": "HYUNDAI",
-          "models": "ACCENT",
-          "years": "2006-2012",
-          "cyl": "1400",
-          "version": "",
-          "motor": "NEW",
-          "valves": "16V",
-          "fuel": "BENCINA",
-          "chassis": ""
-        },
-        {
-          "make": "HYUNDAI",
-          "models": "ACCENT",
-          "years": "2006-2011",
-          "cyl": "1500",
-          "version": "",
-          "motor": "NEW",
-          "valves": "16V",
-          "fuel": "DIESEL",
-          "chassis": ""
-        },
-        {
-          "make": "HYUNDAI",
-          "models": "ACCENT",
-          "years": "2006-2011",
-          "cyl": "1600",
-          "version": "",
-          "motor": "NEW",
-          "valves": "16V",
-          "fuel": "BENCINA",
-          "chassis": ""
-        },
-        {
-          "make": "HYUNDAI",
-          "models": "VERNA SEDAN",
-          "years": "2006-2012",
-          "cyl": "1500",
-          "version": "",
-          "motor": "D4FA",
-          "valves": "16V",
-          "fuel": "DIESEL",
-          "chassis": ""
-        },
-        {
-          "make": "KIA",
-          "models": "PRIDE",
-          "years": "2005-2012",
-          "cyl": "1500",
-          "version": "",
-          "motor": "D4FA",
-          "valves": "16V",
-          "fuel": "DIESEL",
-          "chassis": ""
-        },
-        {
-          "make": "KIA",
-          "models": "RIO",
-          "years": "2006-2008",
-          "cyl": "1600",
-          "version": "",
-          "motor": "G4ED",
-          "valves": "16V",
-          "fuel": "BENCINA",
-          "chassis": ""
-        },
-        {
-          "make": "KIA",
-          "models": "RIO 5 JB",
-          "years": "2006-2011",
-          "cyl": "1400",
-          "version": "",
-          "motor": "G4EE",
-          "valves": "16V",
-          "fuel": "BENCINA",
-          "chassis": ""
-        }
-      ],
-      "price": 33.8,
-      "stock": 2,
-      "img": "https://lh3.googleusercontent.com/pw/AP1GczNzlijHA04uG6VV5J7asEM7_6hu_1nX091KidjuPVuyHQzm4RhZJbP2VrNAOAR3Uri-DnYl9Xx5gEDei66x_l2n6Hm0v-9lGMcYNs88BMTSd5dA0HMBcwESMnvJbIiuvVD-NRRWj4Bn5FwRTiJmzjS_=w1333-h1000-s-no?authuser=0",
-      "note": "SIN RÓTULA",
-      "offer": false,
-      "offerPriceBefore": 0,
-      "offerNote": ""
-    },
-    {
-      "id": "p-myac3jd5-g8hit",
-      "name": "Bandeja Inferior",
-      "brand": "DAICHI",
-      "oem": "54500-1E000 / BND004080",
-      "catId": "cat-bandejas",
-      "compat": [
-        {
-          "make": "HYUNDAI",
-          "models": "ACCENT",
-          "years": "2004-2006",
-          "cyl": "1300",
-          "version": "",
-          "motor": "PRIME",
-          "valves": "12V",
-          "fuel": "BENCINA",
-          "chassis": ""
-        },
-        {
-          "make": "HYUNDAI",
-          "models": "ACCENT",
-          "years": "2006-2012",
-          "cyl": "1400",
-          "version": "",
-          "motor": "NEW",
-          "valves": "16V",
-          "fuel": "BENCINA",
-          "chassis": ""
-        },
-        {
-          "make": "HYUNDAI",
-          "models": "ACCENT",
-          "years": "2006-2011",
-          "cyl": "1500",
-          "version": "",
-          "motor": "NEW",
-          "valves": "16V",
-          "fuel": "DIESEL",
-          "chassis": ""
-        },
-        {
-          "make": "HYUNDAI",
-          "models": "ACCENT",
-          "years": "2006-2011",
-          "cyl": "1600",
-          "version": "",
-          "motor": "NEW",
-          "valves": "16V",
-          "fuel": "BENCINA",
-          "chassis": ""
-        },
-        {
-          "make": "HYUNDAI",
-          "models": "VERNA SEDAN",
-          "years": "2006-2012",
-          "cyl": "1500",
-          "version": "",
-          "motor": "D4FA",
-          "valves": "16V",
-          "fuel": "DIESEL",
-          "chassis": ""
-        },
-        {
-          "make": "KIA",
-          "models": "PRIDE",
-          "years": "2005-2012",
-          "cyl": "1500",
-          "version": "",
-          "motor": "D4FA",
-          "valves": "16V",
-          "fuel": "DIESEL",
-          "chassis": ""
-        },
-        {
-          "make": "KIA",
-          "models": "RIO",
-          "years": "2006-2008",
-          "cyl": "1600",
-          "version": "",
-          "motor": "G4ED",
-          "valves": "16V",
-          "fuel": "BENCINA",
-          "chassis": ""
-        },
-        {
-          "make": "KIA",
-          "models": "RIO 5 JB",
-          "years": "2006-2011",
-          "cyl": "1400",
-          "version": "",
-          "motor": "G4EE",
-          "valves": "16V",
-          "fuel": "BENCINA",
-          "chassis": ""
-        }
-      ],
-      "price": 32.9,
-      "stock": 2,
-      "img": "https://lh3.googleusercontent.com/pw/AP1GczMCgmNGlN6quYtUPNQGaZP3lOHPfOS9AL3ZJ4TBEy3PC7IYiHpTUjrwoE6mgeblQMI6J1hqQ-jY-Q7iCNwOKeiT6npuLywqhB6hZQEt-WDUlJsothJqoS2tb1uOIqiSL0RP6ZJNHvGcwjKHP04nCLgJ=w1332-h1000-s-no?authuser=0",
-      "note": "SIN RÓTULA",
-      "offer": false,
-      "offerPriceBefore": 0,
-      "offerNote": ""
-    },
-    {
       "id": "p-my8w2mgb-nadn7",
       "name": "Bandeja Inferior",
       "brand": "AND",
-      "oem": "45202-63G01 / BND0168",
+      "oem": "45202-63G01",
       "catId": "cat-bandejas",
       "compat": [
         {
@@ -370,10 +162,10 @@
           "chassis": ""
         }
       ],
-      "price": 30990,
+      "price": 31000,
       "stock": 1,
       "img": "https://lh3.googleusercontent.com/pw/AP1GczNus_1oBCz5QHMG47epLdQ-IOvJyumStIRzNREr3Vl5BMZ7TmKmPS48GvQrOIh2xjdI6Mq2wCmAqiHQd7Zrhg0UM48QsOZrW6V_gx22KcUij0cMiQsY8Vf9EPMUXi_UX7A_PwuPhemqxmuFpXECXAt5=w1334-h1000-s-no?authuser=0",
-      "note": "CON RÓTULA",
+      "note": "CON ROTULA",
       "offer": false,
       "offerPriceBefore": 0,
       "offerNote": ""
@@ -382,7 +174,7 @@
       "id": "p-my8uhq5d-2kj4r",
       "name": "Bandeja Inferior",
       "brand": "AND",
-      "oem": "54501-1W000 / BND0170",
+      "oem": "54501-1W000",
       "catId": "cat-bandejas",
       "compat": [
         {
@@ -455,33 +247,6 @@
       "price": 29500,
       "stock": 2,
       "img": "https://lh3.googleusercontent.com/pw/AP1GczPldm01hS_eIYAYgAOo5FRdJSkQKpnuvTRc0PowCyZr9oaD6xmAcVC9yhHC9GLWjvkfb2T1MNh10Q0vBFs-ULxRRQwUw2jmrFtXkLQgm7MGJMCLYCyvd8JC7_3qbr5vKM1ZobTZrPO8qrkcf4ngZo0d=w1334-h1000-s-no?authuser=0",
-      "note": "CON RÓTULA",
-      "offer": false,
-      "offerPriceBefore": 0,
-      "offerNote": ""
-    },
-    {
-      "id": "p-myaat0k7-um5vx",
-      "name": "Shampoo Concentrado Automotriz",
-      "brand": "Sonax",
-      "oem": "SHA34314341610",
-      "catId": "cat-mxyvbwml-pgj0",
-      "compat": [
-        {
-          "make": "",
-          "models": "",
-          "years": "",
-          "cyl": "",
-          "version": "",
-          "motor": "",
-          "valves": "",
-          "fuel": "",
-          "chassis": ""
-        }
-      ],
-      "price": 4990,
-      "stock": 3,
-      "img": "https://lh3.googleusercontent.com/pw/AP1GczMFxJFh7mgoprGYvXryd7CDJ3Ph5M-UZW_rafqYzKyLXniJUe4Rp7N7FK50Kad3JvpiPdIVJtFE-eOoDorVWomkS7PgeC4s9kynlaaNgHyeju2X2A9metOT9AdQ5TTXD3OE1hHHyVTeoSeljprFoSs=w1333-h1000-s-no?authuser=0",
       "note": "",
       "offer": false,
       "offerPriceBefore": 0,
@@ -491,7 +256,7 @@
       "id": "p-mxyviuqe-fy0h",
       "name": "Palmera Aromatizante New Car",
       "brand": "California Scents",
-      "oem": "ARM302708600",
+      "oem": "ARM",
       "catId": "cat-mxyvbwml-pgj0",
       "compat": [],
       "price": 1000,
