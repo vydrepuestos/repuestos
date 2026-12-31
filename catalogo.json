@@ -1,6 +1,6 @@
 {
   "schema": "tren-delantero.catalog.v1",
-  "updatedAt": "2026-12-30T16:23:20.348Z",
+  "updatedAt": "2026-12-31T13:15:57.805Z",
   "store": {
     "name": "V&D Repuestos",
     "tagline": "Repuestos, Neumáticos y Baterías.",
@@ -99,30 +99,6 @@
       "name": "Bandejas",
       "blurb": "Bandejas y parrillas de suspensión",
       "img": "https://lh3.googleusercontent.com/pw/AP1GczPldm01hS_eIYAYgAOo5FRdJSkQKpnuvTRc0PowCyZr9oaD6xmAcVC9yhHC9GLWjvkfb2T1MNh10Q0vBFs-ULxRRQwUw2jmrFtXkLQgm7MGJMCLYCyvd8JC7_3qbr5vKM1ZobTZrPO8qrkcf4ngZo0d=w1334-h1000-s-no?authuser=0"
-    },
-    {
-      "id": "cat-terminales",
-      "name": "Terminales",
-      "blurb": "Terminales de dirección",
-      "img": ""
-    },
-    {
-      "id": "cat-rotulas",
-      "name": "Rótulas",
-      "blurb": "Rótulas de suspensión",
-      "img": ""
-    },
-    {
-      "id": "cat-bieletas",
-      "name": "Bieletas",
-      "blurb": "Bieletas estabilizadoras",
-      "img": ""
-    },
-    {
-      "id": "cat-amortiguadores",
-      "name": "Amortiguadores",
-      "blurb": "Amortiguadores delanteros",
-      "img": ""
     },
     {
       "id": "cat-mxyvbwml-pgj0",
